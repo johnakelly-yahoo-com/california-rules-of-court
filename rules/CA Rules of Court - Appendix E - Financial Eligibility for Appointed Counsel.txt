@@ -1,0 +1,191 @@
+======================================================================
+  California Rules of Court
+  Appendix E - Financial Eligibility for Appointed Counsel
+======================================================================
+
+Source: Judicial Council of California
+        https://courts.ca.gov/forms-rules/rules-court
+        https://courts.ca.gov/system/files?file=rules-court/roc-appendix-e.pdf
+
+Rule and standard effective dates appear in the history note at the
+end of each rule. Consult those, not this file's date, for currency.
+
+======================================================================
+
+1                                         Appendix E
+ 2
+ 3             Guidelines for Determining Financial Eligibility for County
+ 4         Payment of the Cost of Counsel Appointed by the Court in Proceedings
+ 5                    Under the Guardianship-Conservatorship Law
+ 6
+ 7   1.   Purpose
+ 8
+ 9        These guidelines are adopted to implement Probate Code section 1470(c)(3), which
+10        provides that the Judicial Council shall adopt guidelines to assist in determining
+11        financial eligibility for county payment of all or part of the reasonable sum fixed by
+12        the court for compensation and expenses of counsel appointed by the court under
+13        chapter 4 of part 1 of division 4 of the Probate Code.
+14
+15   2.   Persons responsible for payment of the cost of appointed counsel
+16
+17        Except to the extent that they are determined to be unable to pay for all or any
+18        portion of the cost of appointed counsel under paragraph 5 of these guidelines, the
+19        following persons or estates of persons (referred to collectively as the “responsible
+20        person”) are responsible for the payment of that cost:
+21
+22        A.    The estate of the ward or proposed ward in a guardianship proceeding under
+23              section 1470;
+24
+25        B.    The parent or parents of the ward or proposed ward in a guardianship
+26              proceeding under section 1470;
+27
+28        C.    The estate of a conservatee or proposed conservatee in a conservatorship
+29              proceeding under sections 1470–1472;
+30
+31        D.    The conservatee or proposed conservatee, if he or she has no estate, in a
+32              conservatorship proceeding under sections 1471–1472;
+33
+34        E.    The person alleged to lack legal capacity in a proceeding to authorize a
+35              particular transaction in community property under sections 1471–1472, to
+36              the extent the court does not order the cost paid from the proceeds of the
+37              transaction under section 1472(a)(3); and
+38
+39        F.    The health care patient in a proceeding to determine his or her capacity to
+40              make a health care decision under sections 1471–1472.
+41
+42   3.   Cost of appointed counsel
+43
+
+ 1        The cost of appointed counsel is the reasonable sum fixed by the court after the
+ 2        performance of legal services under Probate Code section 1470 or section 1472 for
+ 3        the compensation and expenses of appointed counsel.
+ 4
+ 5   4.   Presumed eligibility for county payment
+ 6
+ 7        Except as provided in paragraph 7, the person responsible for payment of the cost
+ 8        of appointed counsel is presumed to be eligible for payment by the county of that
+ 9        cost if the person satisfies one or more of the following three conditions:
+10
+11        A.   The responsible person is eligible for:
+12
+13             (1)   Supplemental Security Income (SSI) and State Supplementary
+14                   Payment (SSP);
+15
+16             (2)   Medi-Cal;
+17
+18             (3)   General Assistance or General Relief (GA/GR) Program (county
+19                   general relief);
+20
+21             (4)   Cash Assistance Program for [aged, blind, and disabled legal]
+22                   Immigrants (CAPI);
+23
+24             (5)   CalWORKs (California Work Opportunity and Responsibility to Kids)
+25                   or Tribal (Native American) TANF (Temporary Assistance for Needy
+26                   Families) grant program;
+27
+28             (6)   CalFresh (Supplemental Nutrition Assistance Program (SNAP)) or
+29                   California Food Assistance Program (CFAP), a California program for
+30                   immigrants not eligible for federal SNAP; or
+31
+32             (7)   In-Home Supportive Services (IHSS);
+33
+34        B.   The responsible person’s income is 125 percent or less of current federal
+35             poverty guidelines, updated periodically in the Federal Register by the United
+36             States Department of Health and Human Services; or
+37
+38        C.   The responsible person, as individually determined by the court, cannot pay
+39             the cost of appointed counsel without using funds that would be normally
+40             used to pay for the common necessaries of life for the responsible person and
+41             his or her family.
+42
+
+ 1   5.    Determination of responsible person’s obligation for the cost of appointed
+ 2         counsel
+ 3
+ 4         If the court finds that the responsible person, including a responsible person
+ 5         described in paragraph 4, can pay all or a portion of the cost of appointed counsel,
+ 6         can pay those costs in installments, or can pay those costs under some other
+ 7         equitable arrangement without using money that normally would pay for the
+ 8         common necessaries of life for the responsible person and the responsible person’s
+ 9         family, the court may order the responsible person to pay appointed counsel
+10         directly, reimburse the county for the costs of appointed counsel paid by the
+11         county, or both, in part or on such other terms as the court determines are fair and
+12         reasonable under the circumstances.
+13
+14   6.    Apportionment
+15
+16         If the responsible person is the estate of a ward or proposed ward and one or both
+17         of his or her parents, the court may allocate the amount determined to be payable
+18         by the responsible person under paragraph 5 among them in any proportions the
+19         court deems just.
+20
+21   7.    Private appointed counsel for conservatee under section 1470
+22
+23         A conservatee or proposed conservatee for whom private counsel is appointed
+24         under Probate Code section 1470 is ineligible for payment by the county of any
+25         portion of the cost of appointed counsel.
+26
+27   8.    Amount payable by the county
+28
+29         Except as provided in paragraph 7, the amount payable by the county for the cost of
+30         appointed counsel is all or any part of the cost that the court determines that the
+31         responsible person cannot pay under paragraph 5.
+32
+33   Appendix E adopted effective January 1, 2013.
+34
+35                                   Advisory Committee Comment
+36
+37   The guidelines placed in Appendix E to the California Rules of Court are not rules of court. They
+38   are based in part on the conditions for granting an initial court fee waiver under Government
+39   Code section 68632(a)–(c). For the purposes of these guidelines as well as of that Government
+40   Code section, the term “common necessaries of life” has the same meaning it had in Code of
+41   Civil Procedure section 706.051(c)(1) before the amendment of that section effective on January
+42   1, 2012. (Assem. Bill 1388; Stats. 2011, ch. 694, § 1.)
+43
+
+ 1   The 2012 amendment of section 706.051(c)(1) completely eliminated “common necessaries of
+ 2   life” from that code section. The deleted phrase referred to an exception to the exemption
+ 3   provided in the section from an earnings withholding order for amounts the debtor can prove are
+ 4   necessary to support himself or herself and his or her family, often referred to as the support
+ 5   exemption. In other words, under former section 706.051(c)(1), the support exemption of section
+ 6   706.051(b) would not apply to shield the debtor from an earnings withholding order to collect a
+ 7   debt incurred to purchase the “common necessaries of life.”
+ 8
+ 9   The following appellate cases discussed the meaning of “common necessaries of life” as that
+10   phrase was used in section 706.051(c)(1) and predecessor code sections that used the phrase for
+11   the same purpose:
+12
+13       •   A debt for hospital services to defendant or his family was based on the common
+14           necessaries of life. (J. J. MacIntyre Co. v. Duren (1981) 118 Cal.App.3d Supp. 16.)
+15
+16       •   The performance of legal services and the advancement of costs of litigation giving rise
+17           to award to an attorney in marriage dissolution action qualified as “common necessaries
+18           of life” for the benefit of the debtor’s indigent wife, thereby permitting the attorney to
+19           enforce the award by writ of execution on the husband’s earnings against his claim of the
+20           support exemption. (In re Marriage of Pallesi (1977) 73 Cal.App.3d 424.)
+21
+22       •   “Common necessaries of life,” in former section 690.11 (repealed) exempting debts
+23           incurred for common necessaries of life from a statute protecting all of a judgment
+24           debtor’s earnings from execution or attachment if earnings were necessary for the support
+25           of the debtor’s family, did not refer to “necessaries” in the broad sense, but meant things
+26           that are ordinarily required for everyone’s sustenance. (Ratzlaff v. Portillo (1971) 14
+27           Cal.App.3d 1013.)
+28
+29       •   Attorney’s fees former wife incurred in obtaining divorce were not common “necessaries
+30           of life” within the meaning of former section 690.11 (repealed). (Lentfoehr v. Lentfoehr
+31           (1955) 134 Cal.App.2d Supp. 905.)
+32
+33       •   “Common necessaries of life,” as used in former section 690.11 (repealed), exempting all
+34           of the earnings of a debtor if necessary for the use or support of debtor’s family residing
+35           within the state, except as against the collection of debts incurred by debtor, his wife, or
+36           family for common necessaries of life—meant those things that are commonly required
+37           by persons for their sustenance regardless of their employment or status. (Los Angeles
+38           Finance Co. v. Flores (1952) 110 Cal.App.2d Supp. 850.)
+39
+40       •   In proceedings supplemental to execution, the debtor was required to pay one-half of a
+41           check for $47.50, which was in her possession, and which had been received as salary
+42           from the Works Progress Administration, in partial satisfaction of a judgment based on a
+43           necessary of life, although money may have been needed by debtor for the support of
+
+1   herself and her family. (Medical Finance Association v. Short (1939)
+2   36 Cal.App.2d Supp. 745.)

@@ -1,0 +1,57 @@
+name: Update California Rules of Court
+
+on:
+  schedule:
+    # 3:15 AM Pacific (10:15 UTC), staggered off the codes repo's 10:00 run
+    - cron: '15 10 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install pdftotext
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq poppler-utils
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Download and rebuild the rules
+        run: python3 update_crc.py
+
+      - name: Commit any changes
+        run: |
+          git config user.name "John Kelly"
+          git config user.email "133906045+johnakelly-yahoo-com@users.noreply.github.com"
+
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "No changes -- the Judicial Council has not reposted anything."
+            exit 0
+          fi
+
+          # Name the changed titles in the commit subject so `git log --oneline`
+          # reads as a changelog without needing a separate log file.
+          changed=$(git status --porcelain rules/ \
+            | sed -E 's#^...rules/CA Rules of Court - ##; s#\.txt$##' \
+            | paste -sd '; ' -)
+          pretty_date=$(date -u +'%B %d, %Y')
+
+          git add -A
+          if [ -n "$changed" ]; then
+            git commit -m "Rules updated ${pretty_date}: ${changed}"
+          else
+            git commit -m "Source PDFs reposted ${pretty_date} (no text changes)"
+          fi
+          git push
