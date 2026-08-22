@@ -60,8 +60,15 @@ DOCUMENTS = {
 }
 
 # Titles whose absence should abort the run. The appendices come and go; the
-# numbered titles do not.
-REQUIRED = {k for k in DOCUMENTS if k.startswith("roc-title-")}
+# numbered titles do not. Title 6 has been reserved since the 2007
+# reorganization and the Council delisted its PDF from the index in August
+# 2026 — treat it as optional so the reserved stub's absence does not abort
+# the other twenty documents. It stays in DOCUMENTS so a relisted PDF is
+# picked up automatically.
+REQUIRED = {
+    k for k in DOCUMENTS
+    if k.startswith("roc-title-") and k != "roc-title-6"
+}
 
 
 def slug_stem(href):
