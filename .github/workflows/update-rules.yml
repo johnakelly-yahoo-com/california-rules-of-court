@@ -42,10 +42,12 @@ jobs:
           fi
 
           # Name the changed titles in the commit subject so `git log --oneline`
-          # reads as a changelog without needing a separate log file.
+          # reads as a changelog without needing a separate log file. Porcelain
+          # quotes paths containing spaces, so strip the quotes too; join with
+          # a literal "; " (paste -d cycles through multi-char lists).
           changed=$(git status --porcelain rules/ \
-            | sed -E 's#^...rules/CA Rules of Court - ##; s#\.txt$##' \
-            | paste -sd '; ' -)
+            | sed -E 's#^..."?rules/CA Rules of Court - ##; s#\.txt"?$##' \
+            | paste -sd ';' - | sed 's#;#; #g')
           pretty_date=$(date -u +'%B %d, %Y')
 
           git add -A
