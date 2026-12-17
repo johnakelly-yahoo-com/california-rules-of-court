@@ -31,29 +31,51 @@ jobs:
       - name: Download and rebuild the rules
         run: python3 update_crc.py
 
-      - name: Commit any changes
+      - name: Commit any changes, then the daily check
         run: |
           git config user.name "John Kelly"
           git config user.email "133906045+johnakelly-yahoo-com@users.noreply.github.com"
+          pretty_date=$(date -u +'%B %-d, %Y')
+          result="no change"
 
           if [ -z "$(git status --porcelain)" ]; then
             echo "No changes -- the Judicial Council has not reposted anything."
-            exit 0
+          else
+            # Name the changed titles in the commit subject so that
+            # `git log --oneline -- rules/` reads as a changelog. Porcelain
+            # quotes paths containing spaces, so strip the quotes too; join with
+            # a literal "; " (paste -d cycles through multi-char lists).
+            changed=$(git status --porcelain rules/ \
+              | sed -E 's#^..."?rules/CA Rules of Court - ##; s#\.txt"?$##' \
+              | paste -sd ';' - | sed 's#;#; #g')
+
+            git add -A
+            if [ -n "$changed" ]; then
+              git commit -m "Rules updated ${pretty_date}: ${changed}"
+              result="rules updated"
+            else
+              git commit -m "Source PDFs reposted ${pretty_date} (no text changes)"
+              result="source PDFs reposted, no text changes"
+            fi
           fi
 
-          # Name the changed titles in the commit subject so `git log --oneline`
-          # reads as a changelog without needing a separate log file. Porcelain
-          # quotes paths containing spaces, so strip the quotes too; join with
-          # a literal "; " (paste -d cycles through multi-char lists).
-          changed=$(git status --porcelain rules/ \
-            | sed -E 's#^..."?rules/CA Rules of Court - ##; s#\.txt"?$##' \
-            | paste -sd ';' - | sed 's#;#; #g')
-          pretty_date=$(date -u +'%B %d, %Y')
-
-          git add -A
-          if [ -n "$changed" ]; then
-            git commit -m "Rules updated ${pretty_date}: ${changed}"
+          # Daily check. The rules commit above is made first, so this commit
+          # has only README.md in it. It gives the repository a commit on each
+          # run: GitHub turns a scheduled workflow off in a public repository
+          # after 60 days with no repository activity (the job stopped after
+          # the run of October 22, 2026). It also shows a reader when the copy
+          # was last compared with the source.
+          label="Last checked against the Judicial Council source:"
+          stamp="${label} $(date -u +'%B %-d, %Y (%H:%M UTC)')."
+          if grep -q "^${label}" README.md; then
+            sed -i "s|^${label}.*|${stamp}|" README.md
           else
-            git commit -m "Source PDFs reposted ${pretty_date} (no text changes)"
+            printf '\n---\n\n%s\n' "${stamp}" >> README.md
+          fi
+          git add README.md
+          if git diff --cached --quiet; then
+            echo "README.md already has this minute's line; no daily check commit."
+          else
+            git commit -m "Daily check ${pretty_date}: ${result}"
           fi
           git push

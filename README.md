@@ -14,7 +14,9 @@ Coverage is the full set: Titles 1 through 10, the Standards of Judicial Adminis
 
 The Judicial Council posts each title at a URL carrying a version suffix — `roc-title-3_3.pdf` today, `roc-title-3_4.pdf` after the next repost. Hardcoding those URLs guarantees silent staleness, so the updater discovers them from the index page each run and matches on the slug stem. Output filenames stay stable regardless.
 
-Nothing run-dependent is written into the text files. There is no retrieval timestamp or run number, so a title the council hasn't touched rebuilds byte-identical and produces no diff. That is deliberate: it makes `git log` an accurate record of when each rule actually changed rather than a wall of daily noise.
+Nothing run-dependent is written into the text files. There is no retrieval timestamp or run number, so a title the council hasn't touched rebuilds byte-identical and produces no diff. That is deliberate: it makes `git log --oneline -- rules/` an accurate record of when each rule actually changed.
+
+Each run also makes one "Daily check" commit. It changes only the last line of this file, which gives the date and time of the last comparison with the source. The commit keeps the scheduled job alive: GitHub turns a scheduled workflow off in a public repository after 60 days with no repository activity. A "Rules updated" or "Source PDFs reposted" commit changes only `rules/` and `pdf/`; a "Daily check" commit changes only this file.
 
 If a numbered title disappears from the index page, the run aborts rather than quietly writing a smaller corpus. A site redesign should be loud.
 
@@ -38,3 +40,7 @@ Requires `pdftotext` (`brew install poppler` on macOS). Takes about fifteen seco
 - **`california-local-rules`** — local rules for all 58 counties, refreshed each January and July.
 
 Note that a local clone does not update itself. Run `git pull` before relying on any of these.
+
+---
+
+Last checked against the Judicial Council source: not yet run with the daily check.
