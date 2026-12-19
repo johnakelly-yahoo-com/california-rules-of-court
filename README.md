@@ -43,4 +43,4 @@ Note that a local clone does not update itself. Run `git pull` before relying on
 
 ---
 
-Last checked against the Judicial Council source: December 18, 2026 (10:20 UTC).
+Last checked against the Judicial Council source: December 19, 2026 (10:21 UTC).
